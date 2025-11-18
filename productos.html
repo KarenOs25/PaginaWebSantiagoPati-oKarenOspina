@@ -1,0 +1,173 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Empathy</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background: #f6e5f5;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 40px;
+            color: #4a2f57;
+            font-size: 2.5rem;
+        }
+
+        .productos-container {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .producto {
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            transition: transform .3s ease;
+            text-align: center;
+        }
+
+        .producto:hover {
+            transform: translateY(-5px);
+        }
+
+        .producto img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0px 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .producto h2 {
+            margin: 0 0 10px;
+            color: #5d4e6d;
+        }
+
+        .producto p {
+            margin: 0;
+            color: #333;
+        }
+
+        .volver {
+            display: block;
+            width: fit-content;
+            margin: 30px auto;
+            padding: 10px 20px;
+            background: #bfa3ff;
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: .3s;
+        }
+        .volver:hover {
+            background: #9b80e8;
+        }
+
+        .home-banner {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .home-banner img {
+            width: 100%;
+            max-width: 1200px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="home-banner">
+        <img src="images/Banner.png" alt="Banner">
+    </div>
+
+    <h1>Nuestros Productos</h1>
+
+    <div class="productos-container">
+
+        <div class="producto">
+            <img src="images/1productoCuaderno.png" alt="Producto 1">
+            <h1>Cuaderno</h2>
+            <p> <strong>lo que sientes, así organizas tus pensamientos y procesas emociones.</strong> </p>
+            <p>Ayuda a:<br>
+            - Reducir la ansiedad.<br>
+            - Mejorar la claridad mental.<br>
+            - Organizar ideas.<br>
+            - Conectar contigo mismo.<br>
+</p>
+
+        </div>
+
+        <div class="producto">
+            <img src="images/2productoCoachingOnline.png" alt="Producto 2">
+            <h1>CoachingOnline</h1>
+            <p> <strong>El coaching emocional brinda:</strong></p>
+            - Acompañamiento personalizado.<br>
+            - Motivación.<br>
+            - Establecimiento de metas.<br>
+            - Seguimiento<br>
+            - Contención emocional ligera.<br>
+        </div>
+
+        <div class="producto">
+            <img src="images/3ProductoCursoOnlineDesarrolloPersonal.png" alt="Producto 3">
+            <h1>Curso Online Desarrollo Personal</h1>
+            <p> <strong>Los cursos permiten que la persona:</strong></p>
+            - Aprenda a su ritmo. <br>
+            - Profundice en temas específicos.<br>
+            - Integre teoría. <br>
+            - Desarrolle habilidades como: Atutoestima, resilencia, comunicación asertiva, manejo del estrés, inteligencia emocional, entre otras.<br>
+        </div>
+
+        <div class="producto">
+            <img src="images/4ProductoTarjetaTerapeutica.png" alt="Producto 4">
+            <h1>Tarjeta Terapeutica</h1>
+            <p> <strong>Las tarjetas sirven como:</strong>
+            - Recordatorios positivos diarios.<br>
+            - Activadores de motivación.<br>
+            - Herramientas para manejar la ansiedad en el momento.<br>
+            </p>
+        </div>
+
+        <div class="producto">
+            <img src="images/5ProductoGuiaBienestarEnocional.png" alt="Producto 5">
+            <h1>Guia Bienestar Emocional</h1>
+            <p> <strong>Una guía estructurada puede incluir:</strong>
+            - Educación emocional.<br>
+            - Rutinas de autocuidado.<br>
+            - Técnicas psisológicas.<br>
+            - Ejercicios diarios para fomentar el bienestar emocional.<br>
+            </p>
+        </div>
+
+        <div class="producto">
+            <img src="images/6ProductoEmpathyJournal.png" alt="Producto 6">
+            <h1>Empathy Journal</h1>
+            <p><strong>Es una versión más moderna del cuaderno terapéutico. <br>
+                Sirve para:</strong> <br>
+            - Registrar pensamientos y emociones.<br>
+            - Hacer seguimiento del estado emocional.<br>
+            - Notar avances personales.<br>
+            </p>
+
+        </div>
+
+    </div>
+
+    <a href="app.html" class="volver">⬅ Volver a Empathy</a>
+
+</body>
+</html>

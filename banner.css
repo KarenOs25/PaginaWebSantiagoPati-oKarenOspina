@@ -1,0 +1,16 @@
+.home-banner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+ 
+.home-banner img {
+  width: 100%;
+  height: auto;
+  max-height: 320px; 
+  object-fit: cover;
+  border-radius: 12px;
+}
